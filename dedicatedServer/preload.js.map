@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "sources": ["platform/preload.js"],
+  "sourcesContent": [
+    "function dedicated() {\n    console.log(\"Dedicated platform\");\n\n    return {\n        argv: Promise.resolve(process.argv),\n    }\n}\n\nmodule.exports = dedicated();"
+  ],
+  "mappings": ";ogCAAA,SAAS,CAAS,EAAG,CAGjB,OAFA,QAAQ,IAAI,oBAAoB,EAEzB,CACH,KAAM,QAAQ,QAAQ,QAAQ,IAAI,CACtC,EAGJ,EAAO,QAAU,EAAU",
+  "debugId": "142F3284716998C964756E2164756E21",
+  "names": []
+}

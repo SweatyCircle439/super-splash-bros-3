@@ -6,7 +6,8 @@ const events = {
     onStatsList: (stats) => {}
 };
 
-let config = localStorage.getItem("config")? JSON.parse(localStorage.getItem("config")) : {
+let config = !new URLSearchParams(location.search).has("no-conf") && localStorage.getItem("config")
+    ? JSON.parse(localStorage.getItem("config")) : {
     appearance: {
         playerName: generateName(),
         preferredColor: Math.round(Math.random() * 8),

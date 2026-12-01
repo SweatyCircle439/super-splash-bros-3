@@ -1,0 +1,45 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+	// File Layout
+	// "rootDir": "./src",
+	"outDir": "./js",
+	"allowJs": true,
+	// Environment Settings
+	// See also https://aka.ms/tsconfig/module
+	"module": "preserve",
+	"target": "es2021",
+	// For nodejs:
+	"lib": ["esnext", "dom"],
+	"types": ["node", "bun"],
+	// and npm install -D @types/node
+
+	// Other Outputs
+	"sourceMap": true,
+	"declaration": true,
+	"declarationMap": true,
+
+	// Style Options
+	// "noImplicitReturns": true,
+	// "noImplicitOverride": true,
+	// "noUnusedLocals": true,
+	// "noUnusedParameters": true,
+	// "noFallthroughCasesInSwitch": true,
+	// "noPropertyAccessFromIndexSignature": true,
+
+	// Recommended Options
+	"strict": false,
+	"jsx": "react-jsx",
+	"verbatimModuleSyntax": false,
+	"moduleResolution": "node",
+	"isolatedModules": true,
+	"noUncheckedSideEffectImports": true,
+	"moduleDetection": "force",
+	"skipLibCheck": true,
+	"resolveJsonModule": true,
+	"allowSyntheticDefaultImports": true
+  },
+  "include": [
+	"dedicatedServer/**/*"
+  ]
+}

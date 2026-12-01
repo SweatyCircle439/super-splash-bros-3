@@ -12,7 +12,7 @@
     "build-linux": "electron-builder -l",
     "build-dedicated": "bun dedicatedServer/build.ts",
     "postinstall": "electron-rebuild",
-    "create-web": "bun web/build-web.ts",
+    "build-web": "bun web/build-web.ts",
     "host-web": "bun create-web ; caddy file-server --browse --listen=0.0.0.0:8080 --root=web/dist"
   },
   "repository": {
@@ -33,13 +33,13 @@
   "homepage": "https://github.com/NM-Games/super-splash-bros-2#readme",
   "devDependencies": {
     "@types/ip": "1.1.3",
-    "electron-builder": "26.8.1"
+    "electron-builder": "26.8.1",
+    "electron": "^40.6.0"
   },
   "dependencies": {
     "@achingbrain/ssdp": "4.2.4",
     "@types/bun": "1.3.9",
     "discord-rpc": "4.0.1",
-    "electron": "^40.6.0",
     "ip": "2.0.1",
     "logic-solver": "2.0.1",
     "postinstall-postinstall": "2.1.0",

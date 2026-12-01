@@ -1,0 +1,23 @@
+[Server]
+port = 19189
+bind = "0.0.0.0"
+name = "DJO Lanparty Splash server"
+
+[discover]
+enabled = true
+
+[randomTheme]
+enabled = true
+allowThemes = [
+    "daylight",
+    "sunset",
+#    "night",
+    "synthwave",
+    "foggy",
+    "lava",
+    "slime",
+    "snowy"
+]
+
+[tournamentv2]
+keyFormat = "{{NAME}}@{{IP}}"

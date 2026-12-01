@@ -30,7 +30,8 @@ const fmap = new Map<string, Blob|string>([
                 "plugin.js": await (await Bun.build({
                     entrypoints: [path.join(tomlLocation, "..", conf.Plugin.main)],
                     target: "node",
-                    format: "cjs"
+                    format: "cjs",
+                    sourcemap: false,
                 })).outputs[0].text(),
             }, {compress: "gzip"}).blob();
             await Bun.write(path.join(import.meta.dirname, `dist/${conf.Plugin.id}.SSB3Plugin.gz`), archive);

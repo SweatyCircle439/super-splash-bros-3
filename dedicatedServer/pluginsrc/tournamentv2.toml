@@ -1,0 +1,19 @@
+[Plugin]
+id = "tournamentv2"
+description = "tournament mode"
+main = "tournamentv2.ts"
+
+[autoGame]
+enabled = false
+
+[connector]
+enabled = false
+
+[autoStart]
+enabled = false
+#fillTreshHold = 8
+
+[Config]
+oldGameStartAnywayMS = 20000
+newGameStartAnywayMS = 30000
+keyFormat = "{{IP}}"

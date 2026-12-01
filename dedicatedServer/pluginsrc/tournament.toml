@@ -1,0 +1,16 @@
+[Plugin]
+id = "tournament"
+description = "tournament mode"
+main = "tournament.ts"
+
+[autoGame]
+enabled = false
+
+[connector]
+enabled = false
+
+[autoStart]
+enabled = true
+fillTreshHold = 2
+
+[Config]
